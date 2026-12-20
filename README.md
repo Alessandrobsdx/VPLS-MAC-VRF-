@@ -48,3 +48,11 @@ Se tudo esta certo vamos verificar o bgp dos PES.
 (eVOS3).
 
 ![alt text](https://github.com/Alessandrobsdx/VPLS-MAC-VRF-/blob/main/bgp-evos3.png)
+
+
+
+Agora a parte do tunnel vppls nos PES.
+
+(eVOS).
+
+![alt text](https://github.com/Alessandrobsdx/VPLS-MAC-VRF-/blob/main/bgp-evos.png)
