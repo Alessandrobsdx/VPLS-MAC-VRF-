@@ -22,8 +22,13 @@ Vamos verificar as configurações dos PES.
 ![alt text](https://github.com/Alessandrobsdx/VPLS-MAC-VRF-/blob/main/evos3-conf.png)
 
 
-Configurações dos SWITCH METROS.
+Configurações dos SWITCHS METROS.
 
 SW-METRO-02
 
 ![alt text](https://github.com/Alessandrobsdx/VPLS-MAC-VRF-/blob/main/sw-metro2.png)
+
+
+SW-METRO-03
+
+![alt text](https://github.com/Alessandrobsdx/VPLS-MAC-VRF-/blob/main/sw-metros.png)
