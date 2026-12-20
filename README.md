@@ -15,3 +15,8 @@ Vamos verificar as configurações dos PES.
 (eVOS).
 
 ![alt text](https://github.com/Alessandrobsdx/VPLS-MAC-VRF-/blob/main/evos-conf.png)
+
+
+(eVOS3).
+
+![alt text](https://github.com/Alessandrobsdx/VPLS-MAC-VRF-/blob/main/evos3-conf.png)
