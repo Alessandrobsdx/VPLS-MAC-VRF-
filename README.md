@@ -13,3 +13,5 @@ Através dos PES (eVOS) e (eVOS3) faremos comunicação entre o CE116 e CE17, pe
 Vamos verificar as configurações dos PES.
 
 (eVOS).
+
+![alt text](https://github.com/Alessandrobsdx/VPLS-MAC-VRF-/blob/main/evos-conf.png)
