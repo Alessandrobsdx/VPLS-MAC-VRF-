@@ -62,3 +62,15 @@ Agora a parte do tunnel vppls nos PES.
 (eVOS3).
 
 ![alt text](https://github.com/Alessandrobsdx/VPLS-MAC-VRF-/blob/main/evos3-vpls.png)
+
+
+Teste entres os CES.
+
+CE16
+
+![alt text](https://github.com/Alessandrobsdx/VPLS-MAC-VRF-/blob/main/CE16.png)
+
+
+CE17
+
+![alt text](https://github.com/Alessandrobsdx/VPLS-MAC-VRF-/blob/main/CE17.png)
