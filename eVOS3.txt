@@ -1,0 +1,49 @@
+set version 24.4R1.8-EVO
+set system host-name vEVO3
+set system root-authentication encrypted-password "$1$uIGxnJri$qc7BFAITug8tIF899hX6v0"
+set chassis aggregated-devices ethernet device-count 10
+set chassis pseudowire-service device-count 2048
+set chassis fpc 0 pic 0 tunnel-services
+set chassis network-services enhanced-ip
+set interfaces et-0/0/0 unit 0 family inet address 10.253.0.2/30
+set interfaces et-0/0/0 unit 0 family mpls
+set interfaces et-0/0/10 flexible-vlan-tagging
+set interfaces et-0/0/10 encapsulation flexible-ethernet-services
+set interfaces et-0/0/10 unit 100 encapsulation vlan-ccc
+set interfaces et-0/0/10 unit 100 vlan-id 100
+set interfaces et-0/0/10 unit 600 encapsulation vlan-bridge
+set interfaces et-0/0/10 unit 600 vlan-id 600
+set interfaces lo0 unit 0 family inet address 7.7.7.7/32
+set interfaces lo0 unit 0 family mpls
+set policy-options policy-statement RRC term 2 from protocol direct
+set policy-options policy-statement RRC term 2 from route-filter 7.7.7.7/32 exact
+set policy-options policy-statement RRC term 2 then reject
+set policy-options policy-statement RRC then reject
+set routing-instances VPLS600 instance-type mac-vrf
+set routing-instances VPLS600 protocols evpn encapsulation mpls
+set routing-instances VPLS600 service-type vlan-based
+set routing-instances VPLS600 route-distinguisher 7.7.7.7:500
+set routing-instances VPLS600 vrf-target target:500:500
+set routing-instances VPLS600 vlans VLAN600 vlan-id 600
+set routing-instances VPLS600 vlans VLAN600 interface et-0/0/10.600
+set routing-options router-id 7.7.7.7
+set routing-options autonomous-system 500
+set protocols bgp group RRC type internal
+set protocols bgp group RRC local-address 7.7.7.7
+set protocols bgp group RRC hold-time 20
+set protocols bgp group RRC advertise-inactive
+set protocols bgp group RRC family inet unicast
+set protocols bgp group RRC family l2vpn signaling
+set protocols bgp group RRC family evpn signaling
+set protocols bgp group RRC export RRC
+set protocols bgp group RRC neighbor 8.8.8.8
+set protocols l2circuit neighbor 6.6.6.6 interface et-0/0/10.100 virtual-circuit-id 100
+set protocols l2circuit neighbor 6.6.6.6 interface et-0/0/10.100 description TUNEL_1
+set protocols l2circuit neighbor 6.6.6.6 interface et-0/0/10.100 encapsulation-type ethernet-vlan
+set protocols ldp interface et-0/0/0.0
+set protocols ldp interface lo0.0
+set protocols mpls label-switched-path PE1toPE3 to 8.8.8.8
+set protocols mpls interface et-0/0/0.0
+set protocols mpls interface lo0.0
+set protocols ospf area 0.0.0.0 interface et-0/0/0.0 interface-type p2p
+set protocols ospf area 0.0.0.0 interface lo0.0 passive
