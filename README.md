@@ -41,3 +41,10 @@ Se tudo esta certo vamos verificar o bgp dos PES.
 (eVOS).
 
 ![alt text](https://github.com/Alessandrobsdx/VPLS-MAC-VRF-/blob/main/bgp-evos.png)
+
+
+
+
+(eVOS3).
+
+![alt text](https://github.com/Alessandrobsdx/VPLS-MAC-VRF-/blob/main/bgp-evos3.png)
