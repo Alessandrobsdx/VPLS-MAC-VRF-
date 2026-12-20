@@ -32,3 +32,12 @@ SW-METRO-02
 SW-METRO-03
 
 ![alt text](https://github.com/Alessandrobsdx/VPLS-MAC-VRF-/blob/main/sw-metro3.png)
+
+
+
+Se tudo esta certo vamos verificar o bgp dos PES.
+
+
+(eVOS).
+
+
